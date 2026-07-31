@@ -1,0 +1,22 @@
+{
+  "disabledExtensions": [
+    "@gotgenes/pi-permission-system"
+  ],
+  "defaultProvider": "openrouter",
+  "defaultModel": "z-ai/glm-5.2",
+  "defaultThinkingLevel": "low",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-invisible-continue",
+    "npm:pi-git-commands-extension",
+    "npm:pi-mcp-adapter",
+    "npm:pi-caveman",
+    "npm:pi-subprocess",
+    "npm:pi-codex-goal",
+    "npm:pi-lens",
+    "npm:pi-subagents",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@hypabolic/pi-hypa",
+    "npm:pi-search-hub"
+  ]
+}
